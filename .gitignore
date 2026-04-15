@@ -1,0 +1,20 @@
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Binaries
+*.deb
+
+# OS
+.DS_Store
+Thumbs.db
