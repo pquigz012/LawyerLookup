@@ -12,3 +12,4 @@ app.py is the Python backend server. This is the brain of the app — handles AP
 
 
 /database - cataloged laws and statutes
+<img width="1241" height="1453" alt="image" src="https://github.com/user-attachments/assets/9586b02f-ba33-49b9-ab27-da6b649c39c9" />
